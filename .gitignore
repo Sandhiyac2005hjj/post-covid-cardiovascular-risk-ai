@@ -1,0 +1,32 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Database & Logs (Uncomment db.sqlite3 if you want a fresh DB per clone)
+# db.sqlite3
+*.log
+
+# Raw Large Image Dataset (6,000 images, ~2.65 GB)
+# Excluded from Git to respect GitHub push size limits (2GB limit).
+# Note: Sample test images for inference are included in Deploy/Project/images/
+DATASET/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
